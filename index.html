@@ -36,7 +36,7 @@
                     <button type="button" class="btn btn-success" onclick="kali()">
                         <b>*</b>
                     </button>
-                    <button type="button" class="btn btn-danger">
+                    <button type="button" class="btn btn-danger" onclick="bagi()">
                         <b>/</b>
                     </button>
                 </div>
@@ -84,7 +84,7 @@
 
     //Fungsi untuk pengurangan
     function kurang() {
-        var hasil_kurang = parseFloat(angka1.value) + parseFloat(angka2.value);
+        var hasil_kurang = parseFloat(angka1.value) - parseFloat(angka2.value);
         console.log(hasil_kurang);
 
         //Menampilkan hasil ke elemen dengan id "hasil"
@@ -93,14 +93,22 @@
 
     //Fungsi untuk perkalian
     function kali() {
-        var hasil_kali = parseFloat(angka1.value) + parseFloat(angka2.value);
+        var hasil_kali = parseFloat(angka1.value) * parseFloat(angka2.value);
         console.log(hasil_kali);
 
         //Menampilkan hasil ke elemen dengan id "hasil"
         document.getElementById('hasil').innerHTML = "Hasil: " + hasil_kali;
     }
 
-    
+    //Fungsi untuk pembagian
+    function bagi() {
+        var hasil_bagi = parseFloat(angka1.value) / parseFloat(angka2.value);
+        console.log(hasil_bagi);
+
+        //Menampilkan hasil ke elemen dengan id "hasil"
+        document.getElementById('hasil').innerHTML = "Hasil: " + hasil_bagi;
+    }
+
 
 </script>
 
